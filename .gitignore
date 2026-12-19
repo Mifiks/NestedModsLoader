@@ -1,0 +1,26 @@
+/bin/
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+
+/out/
+/*.ipr
+/*.iws
+/*.iml
+.idea/
+
+/build/
+/.gradle/
+
+/eclipse/
+/run/
+/runs/
+/run-data/
+
+/repo/
+
+# this is just for me!!!!
+CHANGELOG.md
+TODO.md
